@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+/demo-output/
+*.fit
+*.fit.gz
+*.csv
+*.json
+*.gpx
+*.tcx
+*.zip
+.env
+.env.*
